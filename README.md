@@ -1,1 +1,3 @@
-"# Taxi App - Mobile Application" 
+# Taxi App - Mobile Application
+
+Project for laboratory work
